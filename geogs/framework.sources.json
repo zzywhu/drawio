@@ -1,0 +1,72 @@
+{
+  "figure": "framework",
+  "edited_cells": [
+    "gs-refinement-chair-pair-20261108-image-0",
+    "gs-refinement-chair-pair-20261108-image-1"
+  ],
+  "scene": "Replica office3",
+  "original_drawio_sha256": "478f672a790a80aeae27702f47e570ff57feaba7f19c2510bfa41b0e5574c2ab",
+  "original_figure_sha256": "028ffe289d90b11fa86b8fc018b1729856d7e07af452fddabb7296ceda4a16cd",
+  "comparison": "Same nearby training camera, GS refinement iterations 19980 and 34965. Saved depth-derived-normal previews; not an isolated NSDF-loss ablation.",
+  "processing": "Identical integer crop and unmodified source pixels; no smoothing or recoloring.",
+  "sources": [
+    {
+      "source": "/home/zzy/GGS/output/replica/office3/20261104_041448/mid/nearby_train/19980.png",
+      "sha256": "4206134affce3e5631374abe898592f05af8dcf84bd6639ea975f82c55ac656c",
+      "metadata": "/home/zzy/GGS/output/replica/office3/20261104_041448/mid/nearby_train/19980.json",
+      "iteration": 19980,
+      "camera": "frame000030",
+      "role": "nearby_train",
+      "source_crop": [
+        200,
+        680,
+        850,
+        940
+      ],
+      "image_space_roi": [
+        200,
+        0,
+        850,
+        260
+      ],
+      "embedded_png_sha256": "d9b736978771257381ed1b378935a0249462794b7f24f84380ccd61510779c39",
+      "pixel_sha256": "d149fa779ddb65e12f112d7dc07e97871836660c9740790c2bdd3d6696c378fb"
+    },
+    {
+      "source": "/home/zzy/GGS/output/replica/office3/20261104_041448/mid/nearby_train/34965.png",
+      "sha256": "795096d9e76bee75cb2ebc0bd5c9b524aaf0a984cec8d6fcf3e50835b1969600",
+      "metadata": "/home/zzy/GGS/output/replica/office3/20261104_041448/mid/nearby_train/34965.json",
+      "iteration": 34965,
+      "camera": "frame000030",
+      "role": "nearby_train",
+      "source_crop": [
+        200,
+        680,
+        850,
+        940
+      ],
+      "image_space_roi": [
+        200,
+        0,
+        850,
+        260
+      ],
+      "embedded_png_sha256": "a779a716d4c6c7e825c5c69deb6beadb88561b4d2974ced631d3bb53c98cc253",
+      "pixel_sha256": "df0c0ed99c339a3669aaf9769b0aa03effe0557ddfe4e5fc50c8ba82c41fbd93"
+    }
+  ],
+  "export": {
+    "renderer": "Native Draw.io PNG export, scale 2",
+    "canvas_crop": [
+      84,
+      0,
+      2050,
+      790
+    ],
+    "paper_size": [
+      1966,
+      790
+    ],
+    "export_sha256": "f68feaa0e2b3ef24d9933567ccb16e3119f7e12d32b57b57527d1fdb7a59774f"
+  }
+}
