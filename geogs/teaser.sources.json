@@ -1,0 +1,354 @@
+{
+  "processing": "Original saved experiment PNGs, rectangular crops and display scaling only. Each baseline/OBiGS pair uses the identical saved camera and crop. Top boxes indicate corresponding physical objects/regions; detail panels show other views, not literal zooms of the hero image. Geometry images are the saved mesh_normal PNGs at exactly the same camera and crop as the preceding mesh views.",
+  "colors": {
+    "geometry": "#3D89AD",
+    "appearance": "#D17A39"
+  },
+  "groups": {
+    "replica": {
+      "name": "replica",
+      "scene": "room2",
+      "dataset": "replica",
+      "run": "/home/zzy/GGS/output/replica/room2/20261104_005508",
+      "hero_frame": "00014_frame001120.png",
+      "hero": [
+        100,
+        138,
+        1200,
+        680
+      ],
+      "source_split": 650,
+      "geometry_frame": "00012_frame000960.png",
+      "geometry_split": "test",
+      "geometry": [
+        650,
+        350,
+        1190,
+        531
+      ],
+      "appearance_frame": "00045_eval_frame000045.png",
+      "appearance_split": "eval",
+      "appearance": [
+        160,
+        470,
+        580,
+        611
+      ],
+      "hero_marked_regions": {
+        "geometry": [
+          550,
+          195,
+          720,
+          410
+        ],
+        "appearance": [
+          755,
+          592,
+          1120,
+          676
+        ]
+      },
+      "region_semantics": {
+        "geometry": "tabletop leaf-shaped ornament and plant",
+        "appearance": "foreground chair, with its foot shown in eval 45"
+      },
+      "all_six_panels_same_camera": false,
+      "all_method_comparisons_matched_camera": true,
+      "scene_f1_at_5cm": {
+        "GS-SDF": 0.9905885638429428,
+        "Ours": 0.9930211765564778
+      },
+      "roi_psnr_db": {
+        "3DGS": 22.005616193635884,
+        "Ours": 29.21117625896752
+      },
+      "reference": "/media/zzy/T7/SLAM_DATASET/Replica/replica_extra_eval/Replica/room2/eval/results/frame000045.jpg",
+      "reference_sha256": "f31da2318e4ec532838c186e2792a7e8e2d7bd923b94580c3260742d7e256403",
+      "width": 650,
+      "left": -350,
+      "appearance_registration_note": "Orange box identifies the visible body of the foreground chair; its foot lies outside the hero camera field of view and is shown in the alternative top-down eval-45 detail. This is an object correspondence, not a direct crop or same-view pixel registration."
+    },
+    "sculpture": {
+      "name": "sculpture",
+      "scene": "Campus_obj",
+      "dataset": "easycolor",
+      "run": "/home/zzy/GGS/output/easycolor/Campus_obj/20261106_102903",
+      "frame": "00000_1783826151.003809.png",
+      "reference": "/media/zzy/T7/GS_Exp/easycolor/Campus_obj/_data/images/1783826351.006799.png",
+      "hero": [
+        40,
+        180,
+        750,
+        644
+      ],
+      "geometry": [
+        215,
+        185,
+        629,
+        370
+      ],
+      "appearance": [
+        30,
+        174,
+        330,
+        308
+      ],
+      "images": [
+        6,
+        7,
+        32,
+        35,
+        50,
+        55
+      ],
+      "left": 306,
+      "width": 490,
+      "source_split": 395,
+      "roi_psnr_db": {
+        "3DGS": 22.375308407101095,
+        "Ours": 25.443390113605034
+      },
+      "scene_f1_at_5cm": {},
+      "reference_sha256": "6206fa9dfb5a45f115718dd9928cb11b31382902aedb12d1f3d80b59cf9ccede",
+      "all_six_panels_same_camera": false,
+      "camera_pose_unchanged": true,
+      "geometry_frame": "00025_1783826251.005801.png",
+      "appearance_frame": "00050_1783826351.006799.png",
+      "hero_marked_regions": {
+        "geometry": [
+          305,
+          250,
+          515,
+          415
+        ],
+        "appearance": [
+          40,
+          235,
+          250,
+          345
+        ]
+      },
+      "all_method_comparisons_matched_camera": true,
+      "region_semantics": {
+        "geometry": "same loop sculpture, alternate angle",
+        "appearance": "same building fa\u00e7ade, alternate angle"
+      }
+    }
+  },
+  "images": {
+    "4": {
+      "source": "/home/zzy/GGS/output/replica/room2/20261104_005508/test/rgb/00014_frame001120.png",
+      "source_sha256": "bc852cc6d3cb38922a67b2152b51e8eecd354c98f9a6f221a39ce2c19b1afd39",
+      "crop": [
+        100,
+        138,
+        650,
+        680
+      ],
+      "size": [
+        550,
+        542
+      ],
+      "camera": "00014_frame001120.png",
+      "split": "test"
+    },
+    "5": {
+      "source": "/home/zzy/GGS/output/replica/room2/20261104_005508/test/mesh_normal/00014_frame001120.png",
+      "source_sha256": "10e8a502fd34a010408f436d0c8fe66b35516d01d76429835e054c22128fdfb8",
+      "crop": [
+        650,
+        138,
+        1200,
+        680
+      ],
+      "size": [
+        550,
+        542
+      ],
+      "camera": "00014_frame001120.png",
+      "split": "test",
+      "representation": "rendered mesh normals"
+    },
+    "22": {
+      "source": "/media/zzy/T7/GS_Exp/replica/room2/gs-sdf/test/mesh_normal/00012_frame000960.png",
+      "source_sha256": "fcad722f4c33402e43f8aa93bb7343a7961fbdbf0a59e7ea5dba78041f0d5fce",
+      "crop": [
+        650,
+        350,
+        1190,
+        531
+      ],
+      "size": [
+        540,
+        181
+      ],
+      "camera": "00012_frame000960.png",
+      "split": "test",
+      "representation": "rendered mesh normals"
+    },
+    "27": {
+      "source": "/home/zzy/GGS/output/replica/room2/20261104_005508/test/mesh_normal/00012_frame000960.png",
+      "source_sha256": "58ea7c351f1ba006b067dccf28c9e60e73e07b5b0c2a184483d8e6eb9a38e6f8",
+      "crop": [
+        650,
+        350,
+        1190,
+        531
+      ],
+      "size": [
+        540,
+        181
+      ],
+      "camera": "00012_frame000960.png",
+      "split": "test",
+      "representation": "rendered mesh normals"
+    },
+    "40": {
+      "source": "/media/zzy/T7/GS_Exp/replica/room2/3dgs/eval/rgb/00045_eval_frame000045.png",
+      "source_sha256": "f8f63a6758ecde9624a4aa85b65dd71b9b28a072ede54591fe89cce6cce0b362",
+      "crop": [
+        160,
+        470,
+        580,
+        611
+      ],
+      "size": [
+        420,
+        141
+      ],
+      "camera": "00045_eval_frame000045.png",
+      "split": "eval"
+    },
+    "45": {
+      "source": "/home/zzy/GGS/output/replica/room2/20261104_005508/eval/rgb/00045_eval_frame000045.png",
+      "source_sha256": "cad72ff4a8aa58f6a45a52496f7c9120fcdd379c04fe3840768f1915daa239b3",
+      "crop": [
+        160,
+        470,
+        580,
+        611
+      ],
+      "size": [
+        420,
+        141
+      ],
+      "camera": "00045_eval_frame000045.png",
+      "split": "eval"
+    },
+    "6": {
+      "source": "/home/zzy/GGS/output/easycolor/Campus_obj/20261106_102903/test/rgb/00000_1783826151.003809.png",
+      "source_sha256": "6127f4fbba94dd48b5ac269cb0b81ca28ec6f6986d757716e22d383255aa9e4a",
+      "crop": [
+        40,
+        180,
+        395,
+        644
+      ],
+      "size": [
+        355,
+        464
+      ],
+      "camera": "00000_1783826151.003809.png",
+      "split": "test"
+    },
+    "7": {
+      "source": "/home/zzy/GGS/output/easycolor/Campus_obj/20261106_102903/test/mesh_normal/00000_1783826151.003809.png",
+      "source_sha256": "01cb5f55def737c4cbe05ccaf9025892d047018c55752fc2e951f16757966dd6",
+      "crop": [
+        395,
+        180,
+        750,
+        644
+      ],
+      "size": [
+        355,
+        464
+      ],
+      "camera": "00000_1783826151.003809.png",
+      "split": "test",
+      "representation": "rendered mesh normals"
+    },
+    "32": {
+      "source": "/media/zzy/T7/GS_Exp/easycolor/Campus_obj/gs-sdf/test/mesh_normal/00025_1783826251.005801.png",
+      "source_sha256": "d123f8dc1f45377383cb6211d7ccf5a35607856374f9365191f2e8dd536c4b9d",
+      "crop": [
+        215,
+        185,
+        629,
+        370
+      ],
+      "size": [
+        414,
+        185
+      ],
+      "camera": "00025_1783826251.005801.png",
+      "split": "test",
+      "representation": "rendered mesh normals"
+    },
+    "35": {
+      "source": "/home/zzy/GGS/output/easycolor/Campus_obj/20261106_102903/test/mesh_normal/00025_1783826251.005801.png",
+      "source_sha256": "f717baf4f95f9289eb629e99d063c1fabbeaf81dbb1d22c42a2c96bba0dc9050",
+      "crop": [
+        215,
+        185,
+        629,
+        370
+      ],
+      "size": [
+        414,
+        185
+      ],
+      "camera": "00025_1783826251.005801.png",
+      "split": "test",
+      "representation": "rendered mesh normals"
+    },
+    "50": {
+      "source": "/media/zzy/T7/GS_Exp/easycolor/Campus_obj/3dgs/test/rgb/00050_1783826351.006799.png",
+      "source_sha256": "cb49aa0607a440c40b0c64534c6e3cc74590fef1883603ba32cefcc66454dc65",
+      "crop": [
+        30,
+        174,
+        330,
+        308
+      ],
+      "size": [
+        300,
+        134
+      ],
+      "camera": "00050_1783826351.006799.png",
+      "split": "test"
+    },
+    "55": {
+      "source": "/home/zzy/GGS/output/easycolor/Campus_obj/20261106_102903/test/rgb/00050_1783826351.006799.png",
+      "source_sha256": "982c7896a6b843bec45ffbd25d8ca316927ecf275cb8135444051632edf1158e",
+      "crop": [
+        30,
+        174,
+        330,
+        308
+      ],
+      "size": [
+        300,
+        134
+      ],
+      "camera": "00050_1783826351.006799.png",
+      "split": "test"
+    }
+  },
+  "editable_colored_frame_cells": [
+    "teaser-replica-geometry-roi-20261110",
+    "teaser-replica-appearance-roi-20261110",
+    "teaser-replica-detail-border-22-20261110",
+    "teaser-replica-detail-border-27-20261110",
+    "teaser-replica-detail-border-40-20261110",
+    "teaser-replica-detail-border-45-20261110",
+    "teaser-sculpture-geometry-roi-20261110",
+    "teaser-sculpture-appearance-roi-20261110",
+    "teaser-sculpture-detail-border-32-20261110",
+    "teaser-sculpture-detail-border-35-20261110",
+    "teaser-sculpture-detail-border-50-20261110",
+    "teaser-sculpture-detail-border-55-20261110"
+  ],
+  "layout_positions_sizes_and_font_styles_preserved": true,
+  "geometry_representation": "Native rendered mesh-normal images for both hero halves and all geometry comparisons; not GS-rendered normal maps."
+}

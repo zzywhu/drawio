@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="4b64l7W9wMbxJVm4ONM6">
+    <mxGraphModel dx="1420" dy="866" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-12" edge="1" parent="1" source="hGqQMKitBQBeUy6fdzV8-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;" target="hGqQMKitBQBeUy6fdzV8-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;strokeWidth=2;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;相似性得分计算和兴趣地图&lt;/font&gt;&lt;span style=&quot;font-size: 20px;&quot;&gt;生成&lt;/span&gt;" vertex="1">
+          <mxGeometry height="55" width="156" x="178.5" y="287" as="geometry" />
+        </mxCell>
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-13" edge="1" parent="1" source="hGqQMKitBQBeUy6fdzV8-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeWidth=2;" target="hGqQMKitBQBeUy6fdzV8-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;strokeWidth=2;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;调整朝向&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="125" x="194" y="359" as="geometry" />
+        </mxCell>
+        <mxCell id="tjEnWrNyes_vvw_wF3eu-6" edge="1" parent="1" source="hGqQMKitBQBeUy6fdzV8-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;" target="tjEnWrNyes_vvw_wF3eu-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cdeb8b;strokeColor=#36393d;strokeWidth=2;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;路径点推理&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="125" x="194" y="429" as="geometry" />
+        </mxCell>
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-6" edge="1" parent="1" source="hGqQMKitBQBeUy6fdzV8-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;" target="hGqQMKitBQBeUy6fdzV8-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-7" connectable="0" parent="hGqQMKitBQBeUy6fdzV8-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1" value="是" vertex="1">
+          <mxGeometry relative="1" x="-0.1754" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-16" edge="1" parent="1" source="hGqQMKitBQBeUy6fdzV8-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=2;" target="hGqQMKitBQBeUy6fdzV8-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-18" connectable="0" parent="hGqQMKitBQBeUy6fdzV8-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=15;fontStyle=1" value="&lt;font&gt;否&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0333" y="-3" as="geometry">
+            <mxPoint x="-3" y="-33" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffff88;strokeColor=#36393d;strokeWidth=2;" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;任务全部完成？&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="147" x="183" y="557" as="geometry" />
+        </mxCell>
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;strokeWidth=2;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;结束&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="107.5" x="202.75" y="677" as="geometry" />
+        </mxCell>
+        <mxCell id="f1oAXQtDavf-umLjuRbP-3" edge="1" parent="1" source="hGqQMKitBQBeUy6fdzV8-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeWidth=2;" target="f1oAXQtDavf-umLjuRbP-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9f7ed;strokeColor=#36393d;strokeWidth=2;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;开始&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="107.5" x="202.75" y="111" as="geometry" />
+        </mxCell>
+        <mxCell id="tjEnWrNyes_vvw_wF3eu-4" edge="1" parent="1" source="hGqQMKitBQBeUy6fdzV8-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;" target="tjEnWrNyes_vvw_wF3eu-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hGqQMKitBQBeUy6fdzV8-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;strokeWidth=2;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;进入下一个子任务&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="162" x="3" y="359" as="geometry" />
+        </mxCell>
+        <mxCell id="tjEnWrNyes_vvw_wF3eu-2" edge="1" parent="1" source="f1oAXQtDavf-umLjuRbP-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;" target="tjEnWrNyes_vvw_wF3eu-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f1oAXQtDavf-umLjuRbP-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;strokeWidth=2;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;子任务拆分&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="121" x="196" y="171" as="geometry" />
+        </mxCell>
+        <mxCell id="tjEnWrNyes_vvw_wF3eu-9" edge="1" parent="1" source="tjEnWrNyes_vvw_wF3eu-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;" target="hGqQMKitBQBeUy6fdzV8-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tjEnWrNyes_vvw_wF3eu-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;strokeWidth=2;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;自转获取环视影像&lt;/font&gt;" vertex="1">
+          <mxGeometry height="42" width="166" x="173.5" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="tjEnWrNyes_vvw_wF3eu-7" edge="1" parent="1" source="tjEnWrNyes_vvw_wF3eu-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;" target="hGqQMKitBQBeUy6fdzV8-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tjEnWrNyes_vvw_wF3eu-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cce5ff;strokeColor=#36393d;strokeWidth=2;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;移动至目标点&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="125" x="194" y="493" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
